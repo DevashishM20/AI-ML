@@ -1,0 +1,5 @@
+import numpy as np
+a=np.array([[1,22,34,75,99],
+            [1,33,10,33,22]])
+b=a[(20<a)&(a<80)]
+print(b)

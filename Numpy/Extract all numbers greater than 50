@@ -1,0 +1,4 @@
+import numpy as np
+a=np.array([1,4,53,54,2,99,101])
+b=a[a>50]
+print(b)
